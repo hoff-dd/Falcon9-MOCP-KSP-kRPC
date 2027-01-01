@@ -2,7 +2,7 @@
 Coordinate Frame Conventions
 
 KSP / kRPC's CelestialBody.reference_frame is the same frame with y and z exchanged (y to the north pole, z to 90 E),
-which makes it left-handed.  The exchange below is the only place raw KSP vectors are converted.
+which makes it left-handed. The exchange below is the only place raw KSP vectors are converted.
 
 Vessel axes, as kRPC's Vessel.reference_frame defines them:
 x = right, y = forward (the nose), z = down (out of the "belly").
